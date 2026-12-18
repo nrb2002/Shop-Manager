@@ -4,7 +4,7 @@ Project owner: Congo Empire
 
 Author: Baron T.
 
-URL: congoempire.org/shop-manager
+URL: congoempire.org/myShop
 
 Product: Multi-business sales, inventory and financial management application.
 
@@ -19,9 +19,11 @@ The application will allow independent shop owners to:
 - Record purchases and business expenses.
 - Monitor revenue, costs and profitability.
 - Generate and print basic financial statements.
+
 The application will serve multiple independent businesses through one shared platform. Each business will have its own profile, products, sales, inventory and financial records.
 
 Primary objective: Deliver a functional MVP within five working days, prioritizing essential business operations over advanced accounting and unnecessary features.
+
 2. Technical architecture
 The project must work with the existing Bluehost hosting plan and MySQL database. No Node.js server, MongoDB, external backend hosting or additional hosting subscription will be required.
 Frontend
@@ -58,15 +60,17 @@ Icons	Bootstrap Icons
 Authentication	PHP sessions + Google OAuth
 PDF reports	Browser print / Save as PDF
 No React, Angular, Vue, Node.js or frontend build system is required.
+
 3. Functional requirements
-Module 1 — User authentication and business configuration
+
+# Module 1 — User authentication and business configuration
 Essential
 dribbble.com
 
 
 Objective: Allow a business owner to create an account and configure their shop.
 
-Features:
+## Features:
 1. User registration and login.
 2. Google account sign-in.
 3. Business creation.
@@ -75,17 +79,20 @@ Features:
 6. Currency selection (USD or CDF).
 7. Business profile editing.
 8. Secure logout.
-Rules:
+
+## Rules:
 - A user must have at least one business.
 - One user can own multiple businesses, even if the initial interface focuses on one active business.
 - Each business has its own unique identifier.
 - Users can only access businesses for which they have permission.
 - The active business name and logo appear throughout the application.
-Deliverable: A user can register, log in, create a shop and access its dashboard.
-Module 2 — Dashboard
+
+## Deliverable: 
+A user can register, log in, create a shop and access its dashboard.
+
+# Module 2 — Dashboard
 Essential
 behance.net
-
 
 Objective: Give the owner a quick overview of business performance.
 
@@ -102,7 +109,8 @@ Include:
 - Sales performance chart.
 - Quick-action buttons for recording sales, adding products and recording expenses.
 Deliverable: A working dashboard showing real figures retrieved from MySQL.
-Module 3 — Product and category management
+
+# Module 3 — Product and category management
 Essential
 cybrosys.com
 
@@ -128,7 +136,8 @@ Features:
 - View current stock.
 - Identify low-stock products.
 Deliverable: The owner can manage a complete product catalog.
-Module 4 — Sales and point of sale
+
+# Module 4 — Sales and point of sale
 Highest priority
 codecanyon.net
 
@@ -224,6 +233,7 @@ Each expense includes:
 - Date.
 - Payment method.
 Deliverable: The owner can monitor purchases and business operating expenses.
+
 Module 7 — Financial reports
 Essential
 balaka.id
